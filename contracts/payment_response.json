@@ -1,0 +1,23 @@
+{
+  "payment_id": "pay_01JEXMC10000000000000000",
+  "status": "captured",
+  "cart_id": "cm_01JEXM9Q0000000000000000",
+  "payment_mandate_id": "pm_01JEXMB90000000000000000",
+  "order_id": "ord_01JEXMC40000000000000000",
+  "amount": {
+    "amount_minor": 26500,
+    "currency": "GEL"
+  },
+  "decision": {
+    "decision_id": "fd_01JEXMB70000000000000000",
+    "verdict": "allow",
+    "explanation_ka": "თქვენ დაადასტურეთ 265₾ გადახდა."
+  },
+  "decline": null,
+  "human_prompt": null,
+  "provider": {
+    "mode": "sandbox",
+    "pay_id": "6azzo13uw5u2116332",
+    "hold_id": "hd_01JEXK4M0000000000000000"
+  }
+}

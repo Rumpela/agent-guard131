@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ჩემი ანგარიში – ყველაფერი</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="yvelaferi.html">ყველა<span>ფერი</span></a>
+  <span class="header-spacer"></span>
+  <a class="header-link" id="adminLink" href="admin.html" hidden>ადმინის სივრცე</a>
+  <a class="header-link" href="yvelaferi.html">← მაღაზია</a>
+</header>
+
+<main class="page">
+  <section class="subscription-box" id="subscription" hidden></section>
+
+  <section id="guestView" hidden>
+    <div class="card narrow-card">
+      <h1>შესვლა ან რეგისტრაცია</h1>
+      <p class="muted">რეგისტრაცია შეგიძლია ელფოსტით ან ტელეფონის ნომრით.</p>
+      <div id="authForms"></div>
+    </div>
+  </section>
+
+  <section id="memberView" hidden>
+    <div class="profile">
+      <div>
+        <h1 id="profileName"></h1>
+        <p class="muted" id="profileContact"></p>
+      </div>
+      <button type="button" class="secondary-button" id="logoutButton">გასვლა</button>
+    </div>
+
+    <h2>ჩემი შეკვეთები</h2>
+    <div class="account-orders" id="myOrders"><div class="empty">იტვირთება…</div></div>
+
+    <details class="policy">
+      <summary>როგორ ხდება გაუქმება და თანხის დაბრუნება?</summary>
+      <ul>
+        <li><b>სანამ კურიერი გამოვა</b> (სტატუსი „ახალი“ ან „დადასტურებული“) შეკვეთას თავად გააუქმებ. ბარათით გადახდილი თანხა ავტომატურად დაგიბრუნდება ბარათზე.</li>
+        <li><b>მიღებიდან <span id="refundWindow">14</span> დღის განმავლობაში</b> შეგიძლია მოითხოვო თანხის დაბრუნება მთელ შეკვეთაზე ან ცალკეულ პროდუქტებზე. მოთხოვნას განიხილავს ადმინი.</li>
+        <li>დადასტურების შემდეგ ბარათით გადახდილი თანხა ბრუნდება იმავე ბარათზე (ბანკში ასახვას რამდენიმე სამუშაო დღე სჭირდება). კურიერთან გადახდილ თანხას ოპერატორი დაგიკავშირდება.</li>
+        <li>აქციით შეძენილ პროდუქტზე ბრუნდება ის თანხა, რაც რეალურად გადაიხადე.</li>
+        <li>მიტანის საფასური ბრუნდება, თუ შეკვეთა მიტანამდე გაუქმდა. მიღებული შეკვეთის დაბრუნებისას ბრუნდება პროდუქტების ღირებულება.</li>
+        <li><b>გამოწერა</b> შეგიძლია გააუქმო ნებისმიერ დროს: გადახდილი თვე ბოლომდე მოქმედებს და ბარათიდან აღარაფერი ჩამოიჭრება. შეცდომით ჩამოჭრის შემთხვევაში დაგვიკავშირდი და თანხას დაგიბრუნებთ.</li>
+      </ul>
+    </details>
+  </section>
+</main>
+
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth-forms.js"></script>
+<script src="js/solana-pay.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>
